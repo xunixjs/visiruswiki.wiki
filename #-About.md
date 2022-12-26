@@ -19,8 +19,9 @@
 
 > Does Visirus have a key?
 
-> Yes we do, and we are really sorry if you get **undelightful** due to this. Since we are a free script hub, we need to make money in a way.
+> **Yes we do, and we are really sorry if you get undelightful due to this. Since we are a free script hub, we need to make money in a way.**
 
 > Does Visirus key use linkvertise?
 
-> Yes, we use linkvertise to advertise / get money from advertisements using this. This is to maximize / encourage us from updating the script if we earn even bits of revenue!
+> Yes, we use linkvertise to advertise / get money from advertisements using this. Since linkvertise is an usable / extremely useful for advertising, we used this 
+to maximize / encourage us from updating the script if we earn even bits of revenue!

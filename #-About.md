@@ -15,4 +15,8 @@
 
 > Does Visirus have a discord server?
 
-> Yes, we do have a discord server, Check it out for support / help or suggesting commands!
+> Yes, we do have a discord server, Check it out for support / help or suggesting features for your games!
+
+> Does Visirus have a key?
+
+> Yes we do, and we are really sorry if you get un**delightful** due to this. Since we are a free script hub, we need to make money in a way.

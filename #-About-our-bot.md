@@ -9,4 +9,4 @@
 > 11
 > List of commands **(Currently)**
 
-> **This does not include automod systems!**
+> **You can use ?commands or ?cmds to get the list of commands on the visirus server!**

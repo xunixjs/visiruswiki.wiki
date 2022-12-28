@@ -6,7 +6,9 @@
 * This bot was made by `xunixs#7198` (discord) or `xunixjs` (the creator of this wiki)
 
 > Number of commands **(Currently)**
+>
 > 11
+>
 > List of commands **(Currently)**
-
+>
 > **You can use ?commands or ?cmds to get the list of commands on the visirus server!**

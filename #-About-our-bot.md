@@ -12,3 +12,12 @@
 > List of commands **(Currently)**
 >
 > **You can use ?commands or ?cmds to get the list of commands on the visirus server!**
+>
+> List of commands:
+>
+> ?set welcomeChannel┃?get 
+ welcomeChannelID┃?create 
+ welcomeChannel┃?set 
+ goodbyeChannel┃?get 
+ goodbyeChannelID┃?create 
+ goodbyeChannel┃?nomention┃?commands

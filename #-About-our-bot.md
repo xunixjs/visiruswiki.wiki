@@ -3,4 +3,6 @@
 **Visirus Bot**
 
 ***
-* This bot was made by `xunixs#7198` (discord) or xunixsjs
+* This bot was made by `xunixs#7198` (discord) or `xunixjs` (the creator of this wiki)
+
+> Number of commands **(Currently)**

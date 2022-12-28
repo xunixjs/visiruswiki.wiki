@@ -11,7 +11,7 @@
 >
 > List of commands **(Currently)**
 >
-> **You can use ?commands or ?cmds to get the list of commands on the visirus server!**
+> **You can use ?commands or ?cmds to get the updated list of commands on the visirus server!**
 >
 > List of commands:
 >

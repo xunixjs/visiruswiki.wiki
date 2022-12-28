@@ -12,4 +12,7 @@
 >
 > Play around with our custom-made bot!
 >
-> Be notified about our upcoming updates / have a chance to be a beta tester! (Alpha Tester is now gone and only has been given to 1 person.
+> Be notified about our upcoming updates and have a chance to be a beta tester!
+
+* Wanting to have a custom / exclusive role?
+* You can by following these steps!

@@ -9,3 +9,5 @@
 > Giveaways for custom date keys!
 >
 > (Up to **1 YEAR** keys!)
+>
+> Play around with our custom-made bot!
